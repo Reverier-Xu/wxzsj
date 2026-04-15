@@ -1,6 +1,16 @@
 [package]
-name = "wxzsj"
-version = "0.1.0"
-edition = "2024"
+authors      = ["Reverier-Xu <reverier.xu@woooo.tech>"]
+edition      = "2024"
+name         = "wxzsj"
+readme       = "README.md"
+rust-version = "1.93.1"
+version      = "0.0.1"
+
+description   = "Placeholder for next project"
+documentation = "https://docs.rs/wxzsj"
+homepage      = "https://www.woooo.tech/zh-cn/regressor"
+license       = "MIT or Apache-2.0"
+repository    = "https://github.com/Reverier-Xu/wxzsj"
+
 
 [dependencies]
